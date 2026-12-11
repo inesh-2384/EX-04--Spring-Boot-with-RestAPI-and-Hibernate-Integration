@@ -99,3 +99,26 @@ public class MovieController {
         }).orElse(ResponseEntity.notFound().build());
     }
 }
+
+# OUTPUT
+
+# POST /movies
+
+<img width="1717" height="916" alt="Inesh N Workspace API Dashboard" src="https://github.com/user-attachments/assets/7a6da602-26d3-4e73-9fe2-dac0b170be61" />
+
+
+# GET /movies
+<img width="1053" height="558" alt="inesh_workspace_screenshot_2" src="https://github.com/user-attachments/assets/37028cf6-a88a-44ac-858a-86bacded705d" />
+
+
+# PUT /movies/{id}
+
+<img width="1050" height="559" alt="inesh_workspace_screenshot_3" src="https://github.com/user-attachments/assets/216edf2b-7190-4493-8a10-653d456ce622" />
+
+# DELETE /movies/{id}
+
+<img width="1050" height="552" alt="inesh_workspace_screenshot_4" src="https://github.com/user-attachments/assets/139e0180-1414-4830-96fd-14e38d42a23a" />
+
+# RESULT
+
+Thus the development of a Spring Boot application to store and retrieve data from a Movies database is completed successfully
